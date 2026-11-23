@@ -60,7 +60,7 @@ services:
 
   # Cadmus TES API
   cadmus-tes-api:
-    image: vedph2020/cadmus-tes-api:0.0.6
+    image: vedph2020/cadmus-tes-api:1.1.0
     container_name: cadmus-tes-api
     ports:
       - 5101:8080
@@ -86,7 +86,7 @@ services:
 
   # Cadmus TES App
   cadmus-tes-app:
-    image: vedph2020/cadmus-tes-app:0.0.5
+    image: vedph2020/cadmus-tes-app:0.1.0
     container_name: cadmus-tes-app
     ports:
       - 4200:80

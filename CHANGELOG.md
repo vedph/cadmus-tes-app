@@ -1,5 +1,12 @@
 # History
 
+## 0.1.0
+
+- 2026-11-23:
+  - updated Angular and packages.
+  - 🆕 opted into history in editor.
+  - 🆕 opted into help links.
+
 ## 0.0.5
 
 - 2026-11-10: updated Angular and packages.

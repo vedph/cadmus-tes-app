@@ -57,6 +57,12 @@ export const routes: Routes = [
       import('@myrmidon/cadmus-item-search').then((module) => module.ItemSearchComponent),
     canActivate: [jwtGuard],
   },
+  {
+    path: 'items/:id/history',
+    loadComponent: () =>
+      import('@myrmidon/cadmus-ui-history').then((module) => module.ItemHistoryPageComponent),
+    canActivate: [jwtGuard],
+  },
   // cadmus - thesauri
   {
     path: 'thesauri/:id',
@@ -76,16 +82,22 @@ export const routes: Routes = [
   {
     path: 'items/:iid/general',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-general-pg').then(
-        (module) => module.CADMUS_PART_GENERAL_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-general-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_GENERAL_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
   {
     path: 'items/:iid/philology',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-philology-pg').then(
-        (module) => module.CADMUS_PART_PHILOLOGY_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-philology-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_PHILOLOGY_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -93,15 +105,21 @@ export const routes: Routes = [
   {
     path: 'items/:iid/geography',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-geo-pg').then((module) => module.CADMUS_PART_GEO_PG_ROUTES),
+      Promise.all([
+        import('@myrmidon/cadmus-part-geo-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) => history.withHistoryRoutes(module.CADMUS_PART_GEO_PG_ROUTES)),
     canActivate: [jwtGuard],
   },
   // epigraphy
   {
     path: 'items/:iid/epigraphy',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-epigraphy-pg').then(
-        (module) => module.CADMUS_PART_EPIGRAPHY_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-epigraphy-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_EPIGRAPHY_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -109,7 +127,10 @@ export const routes: Routes = [
   {
     path: 'items/:iid/tes',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-tes-pg').then((module) => module.CADMUS_PART_TES_PG_ROUTES),
+      Promise.all([
+        import('@myrmidon/cadmus-part-tes-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) => history.withHistoryRoutes(module.CADMUS_PART_TES_PG_ROUTES)),
     canActivate: [jwtGuard],
   },
   // cadmus - graph

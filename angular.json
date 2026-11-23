@@ -48,8 +48,8 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "4MB",
-                  "maximumError": "5MB"
+                  "maximumWarning": "5MB",
+                  "maximumError": "6MB"
                 },
                 {
                   "type": "anyComponentStyle",
@@ -87,20 +87,24 @@
     "@myrmidon/cadmus-part-tes-site-resources": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-tes-site-resources",
-      "sourceRoot": "projects/myrmidon/cadmus-part-tes-site-resources/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-tes-site-resources",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-tes-site-resources/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-tes-site-resources/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-tes-site-resources/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-tes-site-resources"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -114,20 +118,24 @@
     "@myrmidon/cadmus-part-tes-pg": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-tes-pg",
-      "sourceRoot": "projects/myrmidon/cadmus-part-tes-pg/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-tes-pg",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-tes-pg/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-tes-pg/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-tes-pg/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-tes-pg"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",

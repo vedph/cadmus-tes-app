@@ -60,7 +60,7 @@ services:
 
   # Cadmus TES API
   cadmus-tes-api:
-    image: vedph2020/cadmus-tes-api:1.1.0
+    image: vedph2020/cadmus-tes-api:1.2.0
     container_name: cadmus-tes-api
     ports:
       - 5101:8080
@@ -75,18 +75,23 @@ services:
       - CONNECTIONSTRINGS__INDEX=Server=cadmus-tes-pgsql;port=5432;Database={0};User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__MOL=Server=cadmus-tes-pgsql;port=5432;Database=mol;User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__TAXOSTORE=Server=cadmus-tes-pgsql;port=5432;Database=taxo-tes;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__ICONCLASS=Server=cadmus-tes-pgsql;port=5432;Database=iconclass;User Id=postgres;Password=postgres;Include Error Detail=True
       - SERILOG__CONNECTIONSTRING=mongodb://cadmus-tes-mongo:27017/{0}-log
       - STOCKUSERS__0__PASSWORD=P4ss-W0rd!
       - SEED__DELAY=20
       - MESSAGING__APIROOTURL=http://cadmusapi.azurewebsites.net
       - MESSAGING__APPROOTURL=http://cadmusapi.com/
       - MESSAGING__SUPPORTEMAIL=support@cadmus.com
+    volumes:
+     # download iconclass data from its GitHub in ./iconclass-data:
+     # git clone https://github.com/iconclass/data
+      - ./iconclass-data:/data/iconclass:ro
     networks:
       - cadmus-tes-network
 
   # Cadmus TES App
   cadmus-tes-app:
-    image: vedph2020/cadmus-tes-app:0.1.2
+    image: vedph2020/cadmus-tes-app:0.1.3
     container_name: cadmus-tes-app
     ports:
       - 4200:80

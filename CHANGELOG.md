@@ -3,6 +3,7 @@
 ## 0.1.4
 
 - 2026-11-30: fixed dependencies (dialogs for Iconclass/Pleiades).
+- 2026-11-30: 🐛 fixed Pleiades lookup configuration: added the missing `moreDialog` and `moreDialogConfig`, so that the More button opens the full search to pick a place.
 
 ## 0.1.3
 

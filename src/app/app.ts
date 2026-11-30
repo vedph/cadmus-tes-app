@@ -24,7 +24,9 @@ import { User, AuthJwtService, GravatarPipe } from '@myrmidon/auth-jwt-login';
 import { ThemeToggleComponent } from '@myrmidon/ngx-mat-tools';
 import {
   PLEIADES_LOOKUP_OPTIONS_DIALOG_CONFIG,
+  PLEIADES_QUERY_DIALOG_CONFIG,
   PleiadesLookupOptionsComponent,
+  PleiadesQueryDialogComponent,
   PleiadesRefLookupService,
   PleiadesSearchResult,
 } from '@myrmidon/cadmus-refs-pleiades-lookup';
@@ -93,8 +95,12 @@ export class App implements OnInit, OnDestroy {
         service: inject(PleiadesRefLookupService),
         itemIdGetter: (item: PleiadesSearchResult) => item?.id,
         itemLabelGetter: (item: PleiadesSearchResult) => item?.name,
+        // the settings button opens the lookup filters (no place is picked)
         optDialog: PleiadesLookupOptionsComponent,
         optDialogConfig: PLEIADES_LOOKUP_OPTIONS_DIALOG_CONFIG,
+        // the More button opens the full Pleiades search to pick a place
+        moreDialog: PleiadesQueryDialogComponent,
+        moreDialogConfig: PLEIADES_QUERY_DIALOG_CONFIG,
       },
       // Zotero
       {

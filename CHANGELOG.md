@@ -1,5 +1,9 @@
 # History
 
+## 0.1.4
+
+- 2026-11-30: fixed dependencies (dialogs for Iconclass/Pleiades).
+
 ## 0.1.3
 
 - 2026-11-28: 🆕 added Iconclass.

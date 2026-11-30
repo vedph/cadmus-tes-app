@@ -292,10 +292,10 @@ importers:
         version: 16.0.0(f997d0df9c55fdae9013ee5010799221)
       '@myrmidon/cadmus-part-general-pg':
         specifier: ^20.0.2
-        version: 20.0.2(3742b6011cb381451bae50a1e7b6ab37)
+        version: 20.0.2(741a67379d949202e099c9c2f3d195a0)
       '@myrmidon/cadmus-part-general-ui':
         specifier: ^20.0.2
-        version: 20.0.2(99a08d674ad9a4767f96a3088059681e)
+        version: 20.0.2(20c746fd4a7061686f93c566779960be)
       '@myrmidon/cadmus-part-geo-asserted-locations':
         specifier: ^13.0.0
         version: 13.0.0(f714c9f36e065b2b2e9a063ac8fb3c5c)
@@ -330,8 +330,8 @@ importers:
         specifier: ^12.1.0
         version: 12.1.0(12bd3d838579384bed395d73d506e13a)
       '@myrmidon/cadmus-refs-asserted-ids':
-        specifier: ^11.1.0
-        version: 11.1.0(5bfa9cb255048ce17d7d040dfaee4d16)
+        specifier: ^11.1.1
+        version: 11.1.1(5bfa9cb255048ce17d7d040dfaee4d16)
       '@myrmidon/cadmus-refs-assertion':
         specifier: ^11.0.7
         version: 11.0.7(1d72a0f8b9fb56134ca9e896d1f56f21)
@@ -351,14 +351,14 @@ importers:
         specifier: ^10.0.5
         version: 10.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/ngx-tools@3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2)))
       '@myrmidon/cadmus-refs-iconclass-lookup':
-        specifier: ^0.1.0
-        version: 0.1.0(6c03f51226a641c8c0c8d65af70826f9)
+        specifier: ^0.1.1
+        version: 0.1.1(6c03f51226a641c8c0c8d65af70826f9)
       '@myrmidon/cadmus-refs-lookup':
         specifier: ^11.1.0
         version: 11.1.0(8a286797f8193de22e631b11eeab310b)
       '@myrmidon/cadmus-refs-pleiades-lookup':
-        specifier: ^0.1.0
-        version: 0.1.0(f8f3e2a6002703066ff7bfcb0d7a36f6)
+        specifier: ^0.2.0
+        version: 0.2.0(f8f3e2a6002703066ff7bfcb0d7a36f6)
       '@myrmidon/cadmus-refs-proper-name':
         specifier: ^11.0.5
         version: 11.0.5(cc9bb0c3906ddcb5b79dcc462f4ce26f)
@@ -379,7 +379,7 @@ importers:
         version: 11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))
       '@myrmidon/cadmus-text-ed-md':
         specifier: ^12.0.5
-        version: 12.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-api@20.1.0(56806d3be4127ac7f248048cc7c235df))(@myrmidon/cadmus-refs-asserted-ids@11.1.0(5bfa9cb255048ce17d7d040dfaee4d16))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))
+        version: 12.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-api@20.1.0(56806d3be4127ac7f248048cc7c235df))(@myrmidon/cadmus-refs-asserted-ids@11.1.1(5bfa9cb255048ce17d7d040dfaee4d16))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))
       '@myrmidon/cadmus-text-ed-txt':
         specifier: ^11.0.4
         version: 11.0.4(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))
@@ -1784,8 +1784,8 @@ packages:
       '@myrmidon/cadmus-refs-lookup': ^11.1.0
       '@myrmidon/ngx-mat-tools': ^3.0.1
 
-  '@myrmidon/cadmus-refs-asserted-ids@11.1.0':
-    resolution: {integrity: sha512-UtmNzPoIgMyYhF2wYma53Fzgvm1fSvGdyTXsJh5DKtIR00YOCtUiTtNxEQRg6m2y+uqIftkifDM+fF3qTEOGqA==}
+  '@myrmidon/cadmus-refs-asserted-ids@11.1.1':
+    resolution: {integrity: sha512-ALvT3irerhyPOAIHZmPUcUgJfP2349Y3bpnLn/mJU78zynPp0vVfaoUqbks9fhqkbaWKmOVBN2T3mdUU/dtxAA==}
     peerDependencies:
       '@angular/common': ^22.2.1
       '@angular/core': ^22.2.1
@@ -1857,8 +1857,8 @@ packages:
       '@angular/material': ^22.2.1
       '@myrmidon/ngx-tools': ^3.0.2
 
-  '@myrmidon/cadmus-refs-iconclass-lookup@0.1.0':
-    resolution: {integrity: sha512-sJsdV98OKA+G7UQm2u887gjdCuSmQ46LP8u9sqpz4VnS8ZZ90jMuW+jxFt7+oafGJ9mwD9Ixi7sp3T3o+hCFCA==}
+  '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1':
+    resolution: {integrity: sha512-iH4r+CvUZ/jRkFwyOrzE6De+Hn2EeAnCcuRlZy9UTUjSnxTDcJ90YBOT9qvdmlWRE8qquUWJ/mOsYDEc4DgNew==}
     peerDependencies:
       '@angular/common': ^22.3.0
       '@angular/core': ^22.3.0
@@ -1879,8 +1879,8 @@ packages:
       '@myrmidon/cadmus-refs-doc-references': ^11.0.3
       '@myrmidon/cadmus-ui-object-view': ^1.0.3
 
-  '@myrmidon/cadmus-refs-pleiades-lookup@0.1.0':
-    resolution: {integrity: sha512-USVcBAA8yRwn2HUEOBrQzJfQAW0eQ+QQhZM/pGU2vmP8BcpVb1VcURL3TeU9h3h7bDRBxR1ZBMnxYIE6xEeUOA==}
+  '@myrmidon/cadmus-refs-pleiades-lookup@0.2.0':
+    resolution: {integrity: sha512-BJ9yWGcZGW5hg9iV7ODAlcU6e74oH+Ye8Ji4HBraom4MHEAonXWpVSa+ScdzXGh6JdWClSmlv+IoQwP2QJ2IAQ==}
     peerDependencies:
       '@angular/common': ^22.2.0
       '@angular/core': ^22.2.0
@@ -5666,7 +5666,7 @@ snapshots:
       '@myrmidon/cadmus-ui-flag-set': 10.0.4(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/ngx-tools@3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2)))
       tslib: 2.8.1
 
-  '@myrmidon/cadmus-part-general-pg@20.0.2(3742b6011cb381451bae50a1e7b6ab37)':
+  '@myrmidon/cadmus-part-general-pg@20.0.2(741a67379d949202e099c9c2f3d195a0)':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
@@ -5674,13 +5674,13 @@ snapshots:
       '@myrmidon/cadmus-api': 20.1.0(56806d3be4127ac7f248048cc7c235df)
       '@myrmidon/cadmus-core': 20.1.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@myrmidon/ngx-tools@3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2)))
       '@myrmidon/cadmus-item-editor': 20.2.0(539511453908e0b40c923ee4a5bcb766)
-      '@myrmidon/cadmus-part-general-ui': 20.0.2(99a08d674ad9a4767f96a3088059681e)
+      '@myrmidon/cadmus-part-general-ui': 20.0.2(20c746fd4a7061686f93c566779960be)
       '@myrmidon/cadmus-state': 20.0.2(1e7250f1ec5acfa14fdf3c0e838865bf)
       '@myrmidon/cadmus-ui': 20.2.1(c133d612476818b4752a7336913c569d)
       '@myrmidon/ngx-mat-tools': 3.0.1(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))
       '@myrmidon/ngx-tools': 3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2))
 
-  '@myrmidon/cadmus-part-general-ui@20.0.2(99a08d674ad9a4767f96a3088059681e)':
+  '@myrmidon/cadmus-part-general-ui@20.0.2(20c746fd4a7061686f93c566779960be)':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
@@ -5688,7 +5688,7 @@ snapshots:
       '@jean-merelis/ngx-monaco-editor': 21.0.0(4ac69127d851c1f94bac6289f04da2fc)
       '@myrmidon/cadmus-core': 20.1.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@myrmidon/ngx-tools@3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2)))
       '@myrmidon/cadmus-refs-asserted-chronotope': 12.1.0(12bd3d838579384bed395d73d506e13a)
-      '@myrmidon/cadmus-refs-asserted-ids': 11.1.0(5bfa9cb255048ce17d7d040dfaee4d16)
+      '@myrmidon/cadmus-refs-asserted-ids': 11.1.1(5bfa9cb255048ce17d7d040dfaee4d16)
       '@myrmidon/cadmus-refs-assertion': 11.0.7(1d72a0f8b9fb56134ca9e896d1f56f21)
       '@myrmidon/cadmus-refs-doc-references': 11.0.4(297393fd89aa92ad673d667c3b258a78)
       '@myrmidon/cadmus-refs-historical-date': 10.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/ngx-tools@3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2)))
@@ -5840,7 +5840,7 @@ snapshots:
       '@myrmidon/cadmus-refs-lookup': 11.1.0(8a286797f8193de22e631b11eeab310b)
       '@myrmidon/ngx-mat-tools': 3.0.1(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))
 
-  '@myrmidon/cadmus-refs-asserted-ids@11.1.0(5bfa9cb255048ce17d7d040dfaee4d16)':
+  '@myrmidon/cadmus-refs-asserted-ids@11.1.1(5bfa9cb255048ce17d7d040dfaee4d16)':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
@@ -5906,7 +5906,7 @@ snapshots:
       '@angular/material': 22.3.0(fd5a81155e0b0969ac78886562433326)
       '@myrmidon/ngx-tools': 3.0.2(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)))(rxjs@7.8.2))
 
-  '@myrmidon/cadmus-refs-iconclass-lookup@0.1.0(6c03f51226a641c8c0c8d65af70826f9)':
+  '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1(6c03f51226a641c8c0c8d65af70826f9)':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
@@ -5926,7 +5926,7 @@ snapshots:
       '@myrmidon/cadmus-refs-doc-references': 11.0.4(297393fd89aa92ad673d667c3b258a78)
       '@myrmidon/cadmus-ui-object-view': 1.0.3(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))
 
-  '@myrmidon/cadmus-refs-pleiades-lookup@0.1.0(f8f3e2a6002703066ff7bfcb0d7a36f6)':
+  '@myrmidon/cadmus-refs-pleiades-lookup@0.2.0(f8f3e2a6002703066ff7bfcb0d7a36f6)':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
@@ -5976,13 +5976,13 @@ snapshots:
       '@angular/material': 22.3.0(fd5a81155e0b0969ac78886562433326)
       '@myrmidon/ngx-mat-tools': 3.0.1(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))
 
-  '@myrmidon/cadmus-text-ed-md@12.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-api@20.1.0(56806d3be4127ac7f248048cc7c235df))(@myrmidon/cadmus-refs-asserted-ids@11.1.0(5bfa9cb255048ce17d7d040dfaee4d16))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))':
+  '@myrmidon/cadmus-text-ed-md@12.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-api@20.1.0(56806d3be4127ac7f248048cc7c235df))(@myrmidon/cadmus-refs-asserted-ids@11.1.1(5bfa9cb255048ce17d7d040dfaee4d16))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))':
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3)
       '@angular/material': 22.3.0(fd5a81155e0b0969ac78886562433326)
       '@myrmidon/cadmus-api': 20.1.0(56806d3be4127ac7f248048cc7c235df)
-      '@myrmidon/cadmus-refs-asserted-ids': 11.1.0(5bfa9cb255048ce17d7d040dfaee4d16)
+      '@myrmidon/cadmus-refs-asserted-ids': 11.1.1(5bfa9cb255048ce17d7d040dfaee4d16)
       '@myrmidon/cadmus-text-ed': 11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))
 
   '@myrmidon/cadmus-text-ed-txt@11.0.4(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326))(@myrmidon/cadmus-text-ed@11.0.5(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)(zone.js@0.16.3))(@angular/material@22.3.0(fd5a81155e0b0969ac78886562433326)))':

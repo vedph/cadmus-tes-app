@@ -25,38 +25,26 @@ services:
     networks:
       - cadmus-tes-network
 
-  # Postgis
-  pleiades-pgsql:
+  # PostGIS
+  cadmus-tes-pgis:
     image: postgis/postgis
-    container_name: pleiades-pgsql
-    restart: unless-stopped
+    container_name: cadmus-tes-pgis
     environment:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
       - POSTGRES_DB=postgres
     ports:
-      # pick any port on the host side, here 5434
-      - 127.0.0.1:5434:5432
-    #volumes:
-    #  - pleiades-vol:/var/lib/postgresql
-
-  # Pleiades API
-  pleiades-api:
-    image: vedph2020/pleiades-api:3.0.2
-    container_name: pleiades-api
-    restart: unless-stopped
-    ports:
-      - 127.0.0.1:29139:8080
-    depends_on:
-      - pleiades-pgsql
-    environment:
-      - ASPNETCORE_URLS=http://+:8080
-      - CONNECTIONSTRINGS__DEFAULT=Server=pleiades-pgsql;User ID=postgres;Password=postgres;Port=5432;Database=pleiades;
-      # the seconds delay before database seed starts
-      - SEEDDELAY=30
-    #volumes:
-      # 👉 place dump files in host dump folder here
-      #- ./dump:/var/pleiades
+      - 127.0.0.1:5433:5432
+    networks:
+      - cadmus-tes-network
+    # required by the API's depends_on condition service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - pgis-vol:/var/lib/postgresql
 
   # Cadmus TES API
   cadmus-tes-api:
@@ -67,7 +55,7 @@ services:
     depends_on:
       - cadmus-tes-mongo
       - cadmus-tes-pgsql
-      - pleiades-api
+      - cadmus-tes-pgis
     environment:
       - ASPNETCORE_URLS=http://+:8080
       - CONNECTIONSTRINGS__DEFAULT=mongodb://cadmus-tes-mongo:27017/{0}
@@ -75,6 +63,7 @@ services:
       - CONNECTIONSTRINGS__INDEX=Server=cadmus-tes-pgsql;port=5432;Database={0};User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__TAXOSTORE=Server=cadmus-tes-pgsql;port=5432;Database=taxo-tes;User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__ICONCLASS=Server=cadmus-tes-pgsql;port=5432;Database=iconclass;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__PLEIADES=Server=cadmus-tes-pgis;port=5432;Database=pleiades;User Id=postgres;Password=postgres;Include Error Detail=True
       - SERILOG__CONNECTIONSTRING=mongodb://cadmus-tes-mongo:27017/{0}-log
       - STOCKUSERS__0__PASSWORD=P4ss-W0rd!
       - SEED__DELAY=20
@@ -82,8 +71,9 @@ services:
       - MESSAGING__APPROOTURL=http://cadmusapi.com/
       - MESSAGING__SUPPORTEMAIL=support@cadmus.com
     volumes:
-     # download iconclass data from its GitHub in ./iconclass-data:
-     # git clone https://github.com/iconclass/data
+      # copy bin dumps into ./pleiades-data
+      - ./pleiades-data:/var/pleiades:ro
+      # git clone https://github.com/iconclass/data in iconclass-data
       - ./iconclass-data:/data/iconclass:ro
     networks:
       - cadmus-tes-network
@@ -96,6 +86,7 @@ services:
       - 4200:80
     depends_on:
       - cadmus-tes-api
+      - cadmus-tes-pgis
     networks:
       - cadmus-tes-network
 
@@ -103,5 +94,6 @@ networks:
   cadmus-tes-network:
     driver: bridge
 
-#volumes:
+volumes:
+  pgis-vol:
 #  pleiades-vol:

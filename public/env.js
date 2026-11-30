@@ -12,7 +12,7 @@
   // Taxo
   window.__env.taxoUrl = 'http://localhost:5101/api/';
   // Pleiades API
-  window.__env.pleiadesUrl = 'http://localhost:5000/api/';
+  window.__env.pleiadesUrl = 'http://localhost:5101/api/';
   // help
   window.__env.helpUrlTemplate = [
     'https://vedph.github.io/cadmus-help[-{language}]/parts/{typeId}{separator}{roleId}{separator}{frRoleId}.html',

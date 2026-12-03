@@ -1,6 +1,6 @@
 {
   "name": "cadmus-tes-app",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "scripts": {
     "ng": "ng",
     "start": "node scripts/check-local-libs.js && ng serve",
@@ -25,16 +25,16 @@
     ]
   },
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {
     "@angular/cdk": "~22.3.0",
-    "@angular/common": "^22.3.0",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
     "@angular/material": "~22.3.0",
-    "@angular/platform-browser": "^22.3.0",
-    "@angular/router": "^22.3.0",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "@auth0/angular-jwt": "^5.2.0",
     "@jean-merelis/ngx-monaco-editor": "^21.0.0",
     "@maplibre/ngx-maplibre-gl": "^22.3.1",
@@ -81,8 +81,8 @@
     "@myrmidon/cadmus-refs-doc-references": "^11.0.4",
     "@myrmidon/cadmus-refs-external-ids": "^11.0.4",
     "@myrmidon/cadmus-refs-historical-date": "^10.0.5",
-    "@myrmidon/cadmus-refs-iconclass-lookup": "^0.1.1",
-    "@myrmidon/cadmus-refs-lookup": "^11.1.0",
+    "@myrmidon/cadmus-refs-iconclass-lookup": "^0.1.2",
+    "@myrmidon/cadmus-refs-lookup": "^11.1.1",
     "@myrmidon/cadmus-refs-pleiades-lookup": "^0.2.0",
     "@myrmidon/cadmus-refs-proper-name": "^11.0.5",
     "@myrmidon/cadmus-refs-zotero-lookup": "^1.0.4",
@@ -113,7 +113,7 @@
     "@types/geojson": "^7946.0.16",
     "echarts": "^6.1.0",
     "maplibre-gl": "^6.20.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "monaco-editor": "^0.55.1",
     "ngx-echarts": "^22.0.0",
     "ngx-markdown": "^22.1.1",
@@ -124,11 +124,11 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
-    "@angular/localize": "22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
+    "@angular/localize": "22.3.2",
     "@testing-library/angular": "^19.6.0",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/user-event": "^14.6.13",
+    "@testing-library/user-event": "^14.6.14",
     "@vitest/coverage-v8": "5.1.2",
     "jsdom": "^30.1.3",
     "typescript": "~6.0.3",
@@ -136,6 +136,6 @@
     "zone.js": "0.16.3"
   },
   "optionalDependencies": {
-    "@rollup/rollup-win32-arm64-msvc": "^4.69.1"
+    "@rollup/rollup-win32-arm64-msvc": "^4.69.3"
   }
 }

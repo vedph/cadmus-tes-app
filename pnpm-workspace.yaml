@@ -61,7 +61,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-refs-doc-references@11.0.4'
   - '@myrmidon/cadmus-refs-external-ids@11.0.4'
   - '@myrmidon/cadmus-refs-historical-date@10.0.5'
-  - '@myrmidon/cadmus-refs-lookup@11.0.11'
+  - '@myrmidon/cadmus-refs-lookup@11.0.11 || 11.1.1'
   - '@myrmidon/cadmus-refs-proper-name@11.0.5'
   - '@myrmidon/cadmus-refs-zotero-lookup@1.0.4'
   - '@myrmidon/cadmus-text-block-view@10.0.4'
@@ -71,6 +71,6 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-text-segment@0.0.3'
   - '@myrmidon/cadmus-ui-flag-set@10.0.4'
   - '@myrmidon/cadmus-ui-note-set@12.0.5'
-  - '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1'
+  - '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1 || 0.1.2'
 overrides:
   "@rollup/rollup-win32-arm64-msvc": "4.68.8"

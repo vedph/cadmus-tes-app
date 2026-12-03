@@ -1,5 +1,9 @@
 # History
 
+## 0.1.6
+
+- 2026-12-03: updated packages.
+
 ## 0.1.5
 
 - 2026-11-30: fixed dependencies (dialogs for Iconclass/Pleiades).

@@ -1,5 +1,11 @@
 # History
 
+## 0.1.7
+
+- 2026-12-05:
+  - 🆕 added facet view.
+  - updated Angular and packages.
+
 ## 0.1.6
 
 - 2026-12-03: updated packages.

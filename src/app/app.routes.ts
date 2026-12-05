@@ -170,6 +170,15 @@ export const routes: Routes = [
       ),
     canActivate: [jwtAdminGuard],
   },
+  // cadmus - profile view
+  {
+    path: 'facets/graph',
+    loadComponent: () =>
+      import('./facet-graph-page/facet-graph-page.component').then(
+        (module) => module.FacetGraphPageComponent,
+      ),
+    canActivate: [jwtGuard],
+  },
   // home
   { path: '', redirectTo: 'home', pathMatch: 'full' },
   { path: 'home', component: HomeComponent },

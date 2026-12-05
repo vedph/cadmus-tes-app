@@ -25,7 +25,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-part-geo-asserted-locations@12.1.4'
   - '@myrmidon/cadmus-part-geo-asserted-toponyms@11.1.4'
   - '@myrmidon/cadmus-part-geo-pg@11.0.4'
-  - maplibre-gl@6.11.2
+  - maplibre-gl@6.11.2 || 6.21.0
   - '@myrmidon/cadmus-refs-pleiades-lookup@0.0.3 || 0.0.4 || 0.2.0'
   - '@testing-library/user-event@14.6.9'
   - '@myrmidon/cadmus-api@20.1.0'
@@ -33,7 +33,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-flags-pg@20.0.1'
   - '@myrmidon/cadmus-flags-ui@20.0.1'
   - '@myrmidon/cadmus-graph-pg-ex@20.0.1'
-  - '@myrmidon/cadmus-graph-ui-ex@20.0.2'
+  - '@myrmidon/cadmus-graph-ui-ex@20.0.2 || 20.0.3'
   - '@myrmidon/cadmus-item-editor@20.1.0 || 20.2.0'
   - '@myrmidon/cadmus-item-list@20.1.0 || 20.1.1'
   - '@myrmidon/cadmus-item-search@20.0.2 || 20.0.3'
@@ -72,5 +72,6 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-ui-flag-set@10.0.4'
   - '@myrmidon/cadmus-ui-note-set@12.0.5'
   - '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1 || 0.1.2'
+  - '@myrmidon/cadmus-profile-view@20.0.0'
 overrides:
   "@rollup/rollup-win32-arm64-msvc": "4.68.8"

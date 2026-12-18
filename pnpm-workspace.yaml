@@ -73,5 +73,8 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-ui-note-set@12.0.5'
   - '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1 || 0.1.2'
   - '@myrmidon/cadmus-profile-view@20.0.0'
+  - '@angular/localize@22.3.4'
+  - '@myrmidon/cadmus-thesaurus-store@1.0.2'
+  - '@myrmidon/paged-data-browsers@6.0.2'
 overrides:
   "@rollup/rollup-win32-arm64-msvc": "4.68.8"

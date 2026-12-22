@@ -19,13 +19,13 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-part-philology-pg@18.0.0 || 20.0.1'
   - '@myrmidon/cadmus-part-philology-ui@19.0.1 || 20.0.1'
   - '@rollup/rollup-win32-arm64-msvc@4.62.0 || 4.63.5 || 4.67.2 || 4.68.2'
-  - marked@18.0.7 || 18.1.0 || 18.2.0 || 18.3.0
+  - marked@18.0.7 || 18.1.0 || 18.2.0 || 18.3.0 || 18.4.4
   - '@maplibre/ngx-maplibre-gl@22.0.0'
   - '@myrmidon/cadmus-geo-location@1.0.1 || 1.0.6'
   - '@myrmidon/cadmus-part-geo-asserted-locations@12.1.4'
   - '@myrmidon/cadmus-part-geo-asserted-toponyms@11.1.4'
   - '@myrmidon/cadmus-part-geo-pg@11.0.4'
-  - maplibre-gl@6.11.2 || 6.21.0
+  - maplibre-gl@6.11.2 || 6.21.0 || 6.23.1
   - '@myrmidon/cadmus-refs-pleiades-lookup@0.0.3 || 0.0.4 || 0.2.0'
   - '@testing-library/user-event@14.6.9'
   - '@myrmidon/cadmus-api@20.1.0'
@@ -68,7 +68,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-text-ed-md@12.0.5'
   - '@myrmidon/cadmus-text-ed-txt@11.0.4'
   - '@myrmidon/cadmus-text-ed@11.0.5'
-  - '@myrmidon/cadmus-text-segment@0.0.3'
+  - '@myrmidon/cadmus-text-segment@0.0.3 || 0.0.5'
   - '@myrmidon/cadmus-ui-flag-set@10.0.4'
   - '@myrmidon/cadmus-ui-note-set@12.0.5'
   - '@myrmidon/cadmus-refs-iconclass-lookup@0.1.1 || 0.1.2'

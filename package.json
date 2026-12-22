@@ -28,13 +28,13 @@
   "packageManager": "pnpm@12.30.1",
   "dependencies": {
     "@angular/cdk": "~22.3.4",
-    "@angular/common": "^22.3.3",
-    "@angular/compiler": "^22.3.3",
-    "@angular/core": "^22.3.3",
-    "@angular/forms": "^22.3.3",
+    "@angular/common": "^22.3.4",
+    "@angular/compiler": "^22.3.4",
+    "@angular/core": "^22.3.4",
+    "@angular/forms": "^22.3.4",
     "@angular/material": "~22.3.4",
-    "@angular/platform-browser": "^22.3.3",
-    "@angular/router": "^22.3.3",
+    "@angular/platform-browser": "^22.3.4",
+    "@angular/router": "^22.3.4",
     "@auth0/angular-jwt": "^5.2.0",
     "@jean-merelis/ngx-monaco-editor": "^21.0.0",
     "@maplibre/ngx-maplibre-gl": "^22.3.4",
@@ -93,7 +93,7 @@
     "@myrmidon/cadmus-text-ed": "^11.0.5",
     "@myrmidon/cadmus-text-ed-md": "^12.0.5",
     "@myrmidon/cadmus-text-ed-txt": "^11.0.4",
-    "@myrmidon/cadmus-text-segment": "^0.0.3",
+    "@myrmidon/cadmus-text-segment": "^0.0.5",
     "@myrmidon/cadmus-thesaurus-editor": "^20.0.1",
     "@myrmidon/cadmus-thesaurus-list": "^20.0.1",
     "@myrmidon/cadmus-thesaurus-store": "^1.0.2",
@@ -113,8 +113,8 @@
     "@terraformer/wkt": "^2.2.2",
     "@types/geojson": "^7946.0.16",
     "echarts": "^6.1.0",
-    "maplibre-gl": "^6.22.0",
-    "marked": "^18.4.2",
+    "maplibre-gl": "^6.23.1",
+    "marked": "^18.4.4",
     "monaco-editor": "^0.55.1",
     "ngx-echarts": "^22.0.0",
     "ngx-markdown": "^22.1.1",
@@ -125,7 +125,7 @@
   "devDependencies": {
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
-    "@angular/compiler-cli": "^22.3.3",
+    "@angular/compiler-cli": "^22.3.4",
     "@angular/localize": "22.3.4",
     "@testing-library/angular": "^19.7.0",
     "@testing-library/dom": "^10.4.2",
@@ -137,6 +137,6 @@
     "zone.js": "0.16.4"
   },
   "optionalDependencies": {
-    "@rollup/rollup-win32-arm64-msvc": "^5.0.3"
+    "@rollup/rollup-win32-arm64-msvc": "^5.2.0"
   }
 }
